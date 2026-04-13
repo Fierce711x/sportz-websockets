@@ -9,7 +9,7 @@ const MAX_LIMIT = 100;
 matchesRouter.get("/", async (req, res) => {
   const parsed = listMatchesQuerySchema.safeParse(req.query);
 
-  if (!parsed.success) return res.status(400).json({ error: "invalid query.", details: JSON.stringify(parsed.error) });
+  if (!parsed.success) return res.status(400).json({ error: "invalid query.", details: parsed.error.issues });
 
   const limit = Math.min(parsed.data.limit ?? 50, MAX_LIMIT);
   try {
@@ -23,7 +23,7 @@ matchesRouter.get("/", async (req, res) => {
 matchesRouter.post("/", async (req, res) => {
   const parsed = createMatchSchema.safeParse(req.body);
 
-  if (!parsed.success) return res.status(400).json({ error: "invalid payload.", details: JSON.stringify(parsed.error) });
+  if (!parsed.success) return res.status(400).json({ error: "invalid payload.", details: parsed.error.issues });
 
   const {
     data: { startTime, endTime, homeScore, awayScore },
@@ -42,7 +42,7 @@ matchesRouter.post("/", async (req, res) => {
     const [event] = await db.insert(matches).values(values).returning();
     res.status(201).json({ data: event });
   } catch (e) {
-    res.status(500).json({ error: "failed to create match.", details: JSON.stringify(e) });
+    res.status(500).json({ error: "failed to create match." });
   }
 });
 
