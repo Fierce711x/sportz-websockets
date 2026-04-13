@@ -1,12 +1,16 @@
+import "dotenv/config";
 import express from "express";
+import matchesRouter from "./routes/matchesRouter.js";
 const app = express();
 
 app.use(express.json());
+
 app.get("/", (req, res) => {
   res.send("hello world");
 });
+app.use("/matches", matchesRouter);
 
-app.listen(8080, (err) => {
+app.listen(8080, err => {
   console.log("server running");
 });
 
