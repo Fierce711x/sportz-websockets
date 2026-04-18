@@ -3,6 +3,7 @@ import { getMatchStatus } from "../utils/match-status.js";
 import { desc } from "drizzle-orm";
 import { matches } from "../../db/schema.js";
 import { db } from "../../db/db.js";
+import { matchServices } from "../server.js";
 const MAX_LIMIT = 100;
 export async function getAllMatches(req, res) {
   const parsed = listMatchesQuerySchema.safeParse(req.query);
@@ -38,7 +39,7 @@ export async function createMatch(req, res) {
 
   try {
     const [event] = await db.insert(matches).values(values).returning();
-    if (res.app.locals.broadcastMatchCreated) res.app.locals.broadcastMatchCreated(event);
+    matchServices.broadcastCreatedMatch(event);
     res.status(201).json({ data: event });
   } catch (e) {
     res.status(500).json({ error: "failed to create match." });

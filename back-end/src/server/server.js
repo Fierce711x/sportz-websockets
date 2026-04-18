@@ -3,6 +3,7 @@ import http from "http";
 import express from "express";
 import { attachWebSocketServer } from "./ws/server.js";
 import matchesRouter from "./routes/matchesRouter.js";
+import { MatchService } from "./utils/dependencyInjection.js";
 
 const PORT = process.env.PORT || 8080;
 const HOST = process.env.HOST || "0.0.0.0";
@@ -18,7 +19,7 @@ app.get("/", (req, res) => {
 app.use("/matches", matchesRouter);
 
 const { broadcastMatchCreated } = attachWebSocketServer(server);
-app.locals.broadcastMatchCreated = broadcastMatchCreated;
+export const matchServices = new MatchService({ broadcastMatchCreated });
 server.listen(PORT, HOST, err => {
   const baseUrl = HOST === "0.0.0.0" ? `http://localhost:${PORT}` : `http://${HOST}:${PORT}`;
   console.log(`Server is running on ${baseUrl}`);
