@@ -39,7 +39,7 @@ export async function createMatch(req, res) {
 
   try {
     const [event] = await db.insert(matches).values(values).returning();
-    matchServices.broadcastCreatedMatch(event);
+    matchServices.matchCreated(event);
     res.status(201).json({ data: event });
   } catch (e) {
     res.status(500).json({ error: "failed to create match." });
