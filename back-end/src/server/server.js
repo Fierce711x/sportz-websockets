@@ -28,3 +28,6 @@ server.listen(PORT, HOST, err => {
   console.log(`Server is running on ${baseUrl}`);
   console.log(`WebSocket Server is running on ${baseUrl.replace("http", "ws")}/ws`);
 });
+
+process.on("SIGTERM", () => server.close());
+process.on("SIGINT", () => server.close());
