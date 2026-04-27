@@ -1,18 +1,6 @@
-import {
-  pgEnum,
-  pgTable,
-  serial,
-  text,
-  timestamp,
-  integer,
-  jsonb,
-} from "drizzle-orm/pg-core";
+import { pgEnum, pgTable, serial, text, timestamp, integer, jsonb } from "drizzle-orm/pg-core";
 
-export const matchStatusEnum = pgEnum("match_status", [
-  "scheduled",
-  "live",
-  "finished",
-]);
+export const matchStatusEnum = pgEnum("match_status", ["scheduled", "live", "finished"]);
 
 export const matches = pgTable("matches", {
   id: serial("id").primaryKey(),
@@ -39,7 +27,7 @@ export const commentary = pgTable("commentary", {
   actor: text("actor"),
   team: text("team"),
   message: text("message").notNull(),
-  metaData: jsonb("meta_data"),
-  tage: text("tags").array(),
+  metadata: jsonb("meta_data"),
+  tags: text("tags").array(),
   createdAt: timestamp("created_at").notNull().defaultNow(),
 });
