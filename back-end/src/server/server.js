@@ -2,8 +2,9 @@ import "dotenv/config";
 import http from "http";
 import express from "express";
 import { attachWebSocketServer } from "./ws/server.js";
-import matchesRouter from "./routes/matchesRouter.js";
-import { MatchService } from "./utils/dependencyInjection.js";
+import matchesRouter from "./routers/matchesRouter.js";
+import commentaryRouter from "./routers/commentaryRouter.js";
+import { MatchService, CommentaryService } from "./utils/dependencyInjection.js";
 import { securityMiddleware } from "./arcjet.js";
 
 const PORT = process.env.PORT || 8080;
@@ -20,9 +21,11 @@ app.get("/", (req, res) => {
 
 app.use(securityMiddleware());
 app.use("/matches", matchesRouter);
+app.use("/matches/:id/commentary", commentaryRouter);
 
-const { broadcastMatchCreated } = attachWebSocketServer(server);
+const { broadcastMatchCreated, broadcastCommentary } = attachWebSocketServer(server);
 export const matchServices = new MatchService({ broadcastMatchCreated });
+export const CommentaryServices = new CommentaryService({ broadcastCommentary });
 server.listen(PORT, HOST, err => {
   const baseUrl = HOST === "0.0.0.0" ? `http://localhost:${PORT}` : `http://${HOST}:${PORT}`;
   console.log(`Server is running on ${baseUrl}`);
