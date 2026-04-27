@@ -4,6 +4,7 @@ import express from "express";
 import { attachWebSocketServer } from "./ws/server.js";
 import matchesRouter from "./routes/matchesRouter.js";
 import { MatchService } from "./utils/dependencyInjection.js";
+import { securityMiddleware } from "./arcjet.js";
 
 const PORT = process.env.PORT || 8080;
 const HOST = process.env.HOST || "0.0.0.0";
@@ -16,6 +17,8 @@ app.use(express.json());
 app.get("/", (req, res) => {
   res.send("hello world");
 });
+
+app.use(securityMiddleware());
 app.use("/matches", matchesRouter);
 
 const { broadcastMatchCreated } = attachWebSocketServer(server);
@@ -25,3 +28,6 @@ server.listen(PORT, HOST, err => {
   console.log(`Server is running on ${baseUrl}`);
   console.log(`WebSocket Server is running on ${baseUrl.replace("http", "ws")}/ws`);
 });
+
+process.on("SIGTERM", () => server.close());
+process.on("SIGINT", () => server.close());
