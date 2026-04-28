@@ -1,3 +1,4 @@
 cpp.cpp
 hello
-back-end/.env
+back-end/node_modules/
+.env
