@@ -1,0 +1,179 @@
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "events"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::prototype.addListener 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "http"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::createServer 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Server 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::request 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::get 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "https"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::createServer 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Server 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::request 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::get 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "http2"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::createSecureServer 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Http2ServerRequest.prototype.setTimeout 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Http2ServerResponse.prototype.end 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Http2ServerResponse.prototype.setTimeout 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Http2ServerResponse.prototype.createPushResponse 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "net"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Server.prototype.getConnections 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Server.prototype.close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Socket.prototype.setTimeout 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Socket.prototype.write 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Socket.prototype.connect 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::createConnection 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Server.prototype.listen 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "fs"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::access 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::ftruncate 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::mkdir 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::mkdtemp 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::readdir 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::readFile 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::readlink 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::realpath 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::truncate 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::appendFile 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::symlink 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::copyFile 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::open 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::writeFile 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::chmod 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::fchmod 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::lchmod 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::link 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::rename 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::chown 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::fchown 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::lchown 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::futimes 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::utimes 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::exists 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::fdatasync 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::fstat 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::fsync 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::lstat 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::stat 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::rmdir 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::unlink 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::read 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::write 
+[28/4/2026 14:22:14] [INFO] realpath.native is undefined in module::fs 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "dns"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::lookupService 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::lookup 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolve 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolve4 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolve6 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolveCname 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolveMx 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolveNaptr 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolveNs 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolvePtr 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolveSoa 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolveSrv 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolveTxt 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::resolveAny 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::reverse 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "crypto"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::pbkdf2 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::randomBytes 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::randomFill 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::generateKeyPair 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::scrypt 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "domain"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Domain.prototype.bind 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Domain.prototype.intercept 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "zlib"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Deflate.prototype.close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Inflate.prototype.close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Gzip.prototype.close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Gunzip.prototype.close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::DeflateRaw.prototype.close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::InflateRaw.prototype.close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Unzip.prototype.close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Deflate.prototype.flush 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Inflate.prototype.flush 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Gzip.prototype.flush 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Gunzip.prototype.flush 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::DeflateRaw.prototype.flush 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::InflateRaw.prototype.flush 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Unzip.prototype.flush 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Deflate.prototype.params 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::deflate 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::deflateRaw 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::gunzip 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::gzip 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::inflate 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::inflateRaw 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::unzip 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "child_process"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::exec 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::execFile 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "cluster"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::disconnect 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Worker.prototype.send 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "process"
+[28/4/2026 14:22:14] [INFO] send is undefined in module::process 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::nextTick 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "dgram"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Socket.prototype.bind 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Socket.prototype.close 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Socket.prototype.send 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::createSocket 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "tls"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::connect 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::TLSSocket.prototype.renegotiate 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "stream"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Writable.prototype.write 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Writable.prototype.end 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::finished 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::pipeline 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "global"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::setImmediate 
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::setTimeout 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "inspector"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Session.prototype.post 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "worker_threads"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Worker.prototype.terminate 
+[28/4/2026 14:22:14] [INFO] Instrumenting module:: "readline"
+[28/4/2026 14:22:14] [INFO] Instrumenting function ::Interface.prototype.question 
+[28/4/2026 14:22:14] [INFO] Dependencies : {"@arcjet/inspect":"^1.4.0","@arcjet/node":"^1.4.0","@neondatabase/serverless":"^1.0.2","apminsight":"^5.4.0","drizzle-orm":"^0.45.2","express":"^5.2.1","pg":"^8.20.0","ws":"^8.20.0","zod":"^4.3.6"} 
+[28/4/2026 14:22:14] [INFO]  No time limit restriction for response code ::911 
+[28/4/2026 14:22:14] [INFO] Application not hosted in Kubernetes. 
+[28/4/2026 14:22:14] [INFO] old log file deleted: /Users/waleedelemam/Desktop/sportz project/back-end/apminsightdata/logs/apminsight_agent_logs_28_4_2026_14_21_32_93_17640.log 
+[28/4/2026 14:22:15] [ERROR] HTTP request error: socket hang up 
+[28/4/2026 14:22:15] [ERROR] HTTP request error: socket hang up 
+[28/4/2026 14:22:15] [INFO] Application not hosted in AWS. 
+[28/4/2026 14:22:15] [ERROR] HTTP request error: connect EHOSTUNREACH 169.254.169.254:80 - Local (192.168.1.11:57271) 
+[28/4/2026 14:22:15] [INFO] Application not hosted in Azure 
+[28/4/2026 14:22:15] [ERROR] HTTP request error: getaddrinfo ENOTFOUND metadata.google.internal 
+[28/4/2026 14:22:15] [INFO] Application not hosted in GCP 
+[28/4/2026 14:22:16] [ERROR] HTTP request error: socket hang up 
+[28/4/2026 14:22:16] [INFO] Application not hosted in docker. 
+[28/4/2026 14:22:16] [INFO] Application not hosted in AWS_Fargate 
+[28/4/2026 14:22:16] [INFO] intiating /arh/connect request to plusinsight.site24x7.com:443 
+[28/4/2026 14:22:17] [INFO] Response data for /arh/connect {"result":true,"data":{"response-code":911,"instance-info":{"instanceid":"90ac6a323657def897b20e600c812cf5"},"agent_specific_info":{"transaction.grouping":"","transaction.skip.patterns":"","webtransaction.trace.external.components.count.threshold":30,"bgtransaction.trace.threshold":5,"webtransaction.trace.request.headers.record":false,"normalize.dboperation":true,"bgtransaction.tracking.enabled":false,"transaction.grouping.by.position":"","transaction.keyword.skip.grouping":"","tags":"","webtransaction.trace.input.params.record":false,"bgtransaction.trace.enabled":false,"webtransaction.tracker.drop.threshold":10,"apminsight.log.level":"CRITICAL","exceptions.ignore":"","transaction.key.transactions":"","webtransaction.trace.request.headers.ignore":"X-Site24x7-Id, X-SITE24X7-RUM-APPKEY, X-SITE24X7-RUM-TRACEID, Site24x7SyntheticKey","transaction.skip.listening":"*.css, *.js, *.gif, *.jpg, *.jpeg, *.bmp, *.png, *.ico","application.group.name":"","http.errors.ignore":"","http.errors.track":"","transaction.prefix.grouping":""},"s247_cluster_name":999,"custom_config_info":{"transaction.trace.sql.parametrize":true,"down.alert.enabled":false,"suppress.instance.alerts":false,"cloud.instance.cleanup.threshold":7,"transaction.tracestore.size":30,"last.modified.time":1777375215192,"transaction.trace.threshold":2,"show.instance.port.number":true,"metricstore.bgmetric.bucket.size":100,"transaction.trace.enabled":true,"autoupgrade.enabled":false,"transaction.trace.sql.stacktrace.threshold":3,"transaction.tracking.request.interval":1,"metricstore.dbmetric.bucket.size":500,"metricstore.metric.bucket.size":250,"sql.capture.enabled":true,"apdex.threshold":0.5},"collector-info":{"port":"443","host":"plusinsight.site24x7.com"},"app_id":"jwN6j8rIJT","config_info":{"transaction.trace.sql.parametrize":true,"down.alert.enabled":false,"suppress.instance.alerts":false,"transaction.grouping":"","cloud.instance.cleanup.threshold":7,"bgtransaction.trace.threshold":5,"bgtransaction.tracking.enabled":false,"transaction.keyword.skip.grouping":"","bgtransaction.trace.enabled":false,"autoupgrade.enabled":false,"exceptions.ignore":"","transaction.key.transactions":"","transaction.trace.sql.stacktrace.threshold":3,"application.group.name":"","http.errors.track":"","transaction.skip.patterns":"","last.modified.time":1777375215192,"transaction.trace.threshold":2,"webtransaction.trace.external.components.count.threshold":30,"webtransaction.trace.request.headers.record":false,"show.instance.port.number":true,"normalize.dboperation":true,"transaction.grouping.by.position":"","tags":"","transaction.trace.enabled":true,"webtransaction.trace.input.params.record":false,"webtransaction.tracker.drop.threshold":10,"apminsight.log.level":"CRITICAL","transaction.tracking.request.interval":1,"webtransaction.trace.request.headers.ignore":"X-Site24x7-Id, X-SITE24X7-RUM-APPKEY, X-SITE24X7-RUM-TRACEID, Site24x7SyntheticKey","transaction.skip.listening":"*.css, *.js, *.gif, *.jpg, *.jpeg, *.bmp, *.png, *.ico","http.errors.ignore":"","sql.capture.enabled":true,"apdex.threshold":0.5,"transaction.prefix.grouping":""}}}
+[28/4/2026 14:22:17] [CRITICAL] received response code : "MANAGE_AGENT"
+[28/4/2026 14:23:19] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:24:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:25:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:26:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:27:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:28:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:29:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:30:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:31:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:32:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:33:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:34:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:35:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:36:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:37:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:38:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:39:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:40:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:41:17] [CRITICAL] received empty response data for /arh/nvm request 
+[28/4/2026 14:42:17] [CRITICAL] received empty response data for /arh/nvm request 
